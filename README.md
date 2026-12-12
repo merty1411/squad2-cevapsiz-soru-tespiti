@@ -49,8 +49,8 @@ Projede Hugging Face Datasets üzerinden otomatik indirilen **SQuAD 2.0 (`rajpur
 
 ```bash
 # 1. Depoyu klonlayın ve proje klasörüne girin
-git clone <github-depo-baglantisi>
-cd <proje-klasoru>
+git clone https://github.com/merty1411/squad2-cevapsiz-soru-tespiti.git
+cd squad2-cevapsiz-soru-tespiti
 
 # 2. Sanal ortam oluşturun ve etkinleştirin
 python3 -m venv .venv
