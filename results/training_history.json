@@ -1,0 +1,53 @@
+{
+  "base_model": "distilbert-base-uncased",
+  "device": "mps",
+  "config": {
+    "batch_size": 16,
+    "epochs": 4,
+    "max_length": 256,
+    "learning_rate": 3e-05,
+    "weight_decay": 0.01,
+    "seed": 42,
+    "train_samples": 6000,
+    "val_samples": 1500
+  },
+  "best_epoch": 3,
+  "best_val_f1": 0.6837,
+  "best_val_loss": 0.6522,
+  "total_duration_seconds": 1754.97,
+  "save_dir": "/Users/mertyildiz/Desktop/Doğal Dil İşleme/models/distilbert_squad2",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6953,
+      "val_loss": 0.6774,
+      "val_accuracy": 0.5593,
+      "val_f1": 0.4422,
+      "duration_seconds": 431.87
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6514,
+      "val_loss": 0.6403,
+      "val_accuracy": 0.6147,
+      "val_f1": 0.6047,
+      "duration_seconds": 408.02
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5063,
+      "val_loss": 0.6522,
+      "val_accuracy": 0.6613,
+      "val_f1": 0.6837,
+      "duration_seconds": 452.18
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3495,
+      "val_loss": 0.7546,
+      "val_accuracy": 0.664,
+      "val_f1": 0.6671,
+      "duration_seconds": 460.85
+    }
+  ]
+}

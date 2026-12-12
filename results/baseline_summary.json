@@ -1,0 +1,19 @@
+{
+  "model_path": "/Users/mertyildiz/Desktop/Doğal Dil İşleme/models/baseline_model.joblib",
+  "validation_tuning": {
+    "best_alpha_cosine_weight": 0.5,
+    "best_overlap_weight": 0.5,
+    "best_threshold": 0.48,
+    "score_scale": 5.7088,
+    "val_accuracy": 0.5367,
+    "val_precision": 0.5447,
+    "val_recall": 0.4467,
+    "val_f1": 0.4908
+  },
+  "test_metrics": {
+    "accuracy": 0.5333,
+    "precision": 0.5342,
+    "recall": 0.5207,
+    "f1": 0.5273
+  }
+}

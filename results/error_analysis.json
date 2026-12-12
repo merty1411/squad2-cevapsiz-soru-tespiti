@@ -1,0 +1,176 @@
+{
+  "total_test_samples": 3000,
+  "agreement_breakdown": {
+    "both_correct": 1105,
+    "only_transformer_correct": 878,
+    "only_baseline_correct": 495,
+    "both_wrong": 522
+  },
+  "baseline_errors": {
+    "false_positives_count": 681,
+    "false_negatives_count": 719,
+    "fp_mean_word_overlap": 0.8583,
+    "fn_mean_word_overlap": 0.5177
+  },
+  "transformer_errors": {
+    "false_positives_count": 705,
+    "false_negatives_count": 312,
+    "fp_mean_confidence": 0.7414,
+    "fn_mean_confidence": 0.707,
+    "fp_mean_word_overlap": 0.6926,
+    "fn_mean_context_words": 127.9
+  },
+  "example_cases": {
+    "transformer_fp_high_conf": [
+      {
+        "id": "5ad3ee11604f3c001a3ff7db",
+        "title": "Steam_engine",
+        "question": "Along with marine engines and industrial units, in what machines were marine locomotives popular?",
+        "context_snippet": "The adoption of compounding was common for industrial units, for road engines and almost universal for marine engines after 1880; it was not universally popular in railway locomotives where it was often perceived as complicated. This is partly due to the harsh...",
+        "true_label": 0,
+        "baseline_pred": 1,
+        "baseline_conf": 0.7429,
+        "word_overlap": 0.8571,
+        "cosine_similarity": 0.4745,
+        "transformer_pred": 1,
+        "transformer_conf": 0.9385
+      },
+      {
+        "id": "5ad3c3bc604f3c001a3fefa3",
+        "title": "Steam_engine",
+        "question": "Along with fuel sources, what concern has contributed to the development of the combustion movement?",
+        "context_snippet": "The weight of boilers and condensers generally makes the power-to-weight ratio of a steam plant lower than for internal combustion engines. For mobile applications steam has been largely superseded by internal combustion engines or electric motors. However, mo...",
+        "true_label": 0,
+        "baseline_pred": 0,
+        "baseline_conf": 0.5967,
+        "word_overlap": 0.5714,
+        "cosine_similarity": 0.2513,
+        "transformer_pred": 1,
+        "transformer_conf": 0.9349
+      },
+      {
+        "id": "5ad3f689604f3c001a3ff9e4",
+        "title": "Steam_engine",
+        "question": "In a steam turbine, what are discs mounted on?",
+        "context_snippet": "A steam turbine consists of one or more rotors (rotating discs) mounted on a drive shaft, alternating with a series of stators (static discs) fixed to the turbine casing. The rotors have a propeller-like arrangement of blades at the outer edge. Steam acts upon...",
+        "true_label": 0,
+        "baseline_pred": 1,
+        "baseline_conf": 0.7452,
+        "word_overlap": 1.0,
+        "cosine_similarity": 0.3359,
+        "transformer_pred": 1,
+        "transformer_conf": 0.9331
+      }
+    ],
+    "transformer_fn_high_conf": [
+      {
+        "id": "57268f2bf1498d1400e8e3c6",
+        "title": "European_Union_law",
+        "question": "Which caused the reform to never come into force?",
+        "context_snippet": "Following the Nice Treaty, there was an attempt to reform the constitutional law of the European Union and make it more transparent; this would have also produced a single constitutional document. However, as a result of the referendum in France and the refere...",
+        "true_label": 1,
+        "baseline_pred": 0,
+        "baseline_conf": 0.7297,
+        "word_overlap": 0.5,
+        "cosine_similarity": 0.1121,
+        "transformer_pred": 0,
+        "transformer_conf": 0.9814
+      },
+      {
+        "id": "5737a0acc3c5551400e51f48",
+        "title": "Force",
+        "question": "What didn't Newton's mechanics affext?",
+        "context_snippet": "Newton's laws and Newtonian mechanics in general were first developed to describe how forces affect idealized point particles rather than three-dimensional objects. However, in real life, matter has extended structure and forces that act on one part of an obje...",
+        "true_label": 1,
+        "baseline_pred": 0,
+        "baseline_conf": 0.6204,
+        "word_overlap": 0.5,
+        "cosine_similarity": 0.2879,
+        "transformer_pred": 0,
+        "transformer_conf": 0.9808
+      },
+      {
+        "id": "5726487b5951b619008f6ede",
+        "title": "1973_oil_crisis",
+        "question": "The UK and France had non interruptions in their oil supply as they did not allow which country to use their airfield?",
+        "context_snippet": "The embargo was not uniform across Europe. Of the nine members of the European Economic Community (EEC), the Netherlands faced a complete embargo, the UK and France received almost uninterrupted supplies (having refused to allow America to use their airfields ...",
+        "true_label": 1,
+        "baseline_pred": 0,
+        "baseline_conf": 0.7688,
+        "word_overlap": 0.3636,
+        "cosine_similarity": 0.1754,
+        "transformer_pred": 0,
+        "transformer_conf": 0.9795
+      }
+    ],
+    "transformer_correct_baseline_wrong": [
+      {
+        "id": "5a2c3d73bfd06b001a5aea8e",
+        "title": "Sky_(United_Kingdom)",
+        "question": "What channel never had an HD version?",
+        "context_snippet": "Virgin Media (re-branded in 2007 from NTL:Telewest) started to offer a high-definition television (HDTV) capable set top box, although from 30 November 2006 until 30 July 2009 it only carried one linear HD channel, BBC HD, after the conclusion of the ITV HD tr...",
+        "true_label": 0,
+        "baseline_pred": 1,
+        "baseline_conf": 0.5764,
+        "word_overlap": 0.6667,
+        "cosine_similarity": 0.4013,
+        "transformer_pred": 0,
+        "transformer_conf": 0.9836
+      },
+      {
+        "id": "5ad14b2e645df0001a2d15eb",
+        "title": "European_Union_law",
+        "question": "What year was the Treaty of Amsterdam rejected by the European Union law?",
+        "context_snippet": "The Social Chapter is a chapter of the 1997 Treaty of Amsterdam covering social policy issues in European Union law. The basis for the Social Chapter was developed in 1989 by the \"social partners\" representatives, namely UNICE, the employers' confederation, th...",
+        "true_label": 0,
+        "baseline_pred": 1,
+        "baseline_conf": 0.5341,
+        "word_overlap": 0.7143,
+        "cosine_similarity": 0.2936,
+        "transformer_pred": 0,
+        "transformer_conf": 0.9834
+      },
+      {
+        "id": "5ad28597d7d075001a4298b1",
+        "title": "Force",
+        "question": "What electroweak theory has not been developed?",
+        "context_snippet": "The weak force is due to the exchange of the heavy W and Z bosons. Its most familiar effect is beta decay (of neutrons in atomic nuclei) and the associated radioactivity. The word \"weak\" derives from the fact that the field strength is some 1013 times less tha...",
+        "true_label": 0,
+        "baseline_pred": 1,
+        "baseline_conf": 0.6431,
+        "word_overlap": 1.0,
+        "cosine_similarity": 0.1662,
+        "transformer_pred": 0,
+        "transformer_conf": 0.9833
+      }
+    ],
+    "baseline_fp_high_overlap": [
+      {
+        "id": "5ad039be77cf76001a686e5f",
+        "title": "Scottish_Parliament",
+        "question": "Which committees do not reflect the balance of parties across Parliament?",
+        "context_snippet": "Subject Committees are established at the beginning of each parliamentary session, and again the members on each committee reflect the balance of parties across Parliament. Typically each committee corresponds with one (or more) of the departments (or ministri...",
+        "true_label": 0,
+        "baseline_pred": 1,
+        "baseline_conf": 0.7345,
+        "word_overlap": 1.0,
+        "cosine_similarity": 0.3164,
+        "transformer_pred": 0,
+        "transformer_conf": 0.9808
+      },
+      {
+        "id": "5a25d23bef59cd001a623ce6",
+        "title": "Construction",
+        "question": "Because of integration what are growing beyond services of architects?",
+        "context_snippet": "Several project structures can assist the owner in this integration, including design-build, partnering and construction management. In general, each of these project structures allows the owner to integrate the services of architects, interior designers, engi...",
+        "true_label": 0,
+        "baseline_pred": 1,
+        "baseline_conf": 0.7508,
+        "word_overlap": 1.0,
+        "cosine_similarity": 0.3463,
+        "transformer_pred": 0,
+        "transformer_conf": 0.7202
+      }
+    ]
+  }
+}

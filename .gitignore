@@ -1,0 +1,28 @@
+# Python sanal ortam ve derleme artıkları
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Ortam değişkenleri ve gizli/kişisel bilgiler
+.env
+.env.*
+TUBITAK_2209A_Sonuc_Raporu.pdf
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+
+# Büyük ham/işlenmiş veri dosyaları ve eğitilmiş model ağırlıkları
+# (Veri seti ve modeller src/ içindeki betiklerle otomatik olarak yeniden üretilir)
+data/*.csv
+models/baseline_model.joblib
+models/distilbert_squad2/
+*.safetensors
+*.bin
+*.joblib
+
+# Log ve geçici dosyalar
+*.log
+.ipynb_checkpoints/
